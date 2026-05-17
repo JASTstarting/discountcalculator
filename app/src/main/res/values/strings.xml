@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Калькулятор скидки</string>
+
+    <string name="title">Расчёт скидки</string>
+    <string name="enter_amount">Введите сумму покупки:</string>
+    <string name="amount_hint">Например: 1500</string>
+    <string name="calculate">Рассчитать</string>
+    <string name="result_title">Результат:</string>
+
+    <string name="purchase_amount">Сумма покупки:</string>
+    <string name="discount_percent">Скидка:</string>
+    <string name="discount_amount">Сумма скидки:</string>
+    <string name="total_amount">Итого к оплате:</string>
+
+    <string name="cart_icon">Иконка корзины</string>
+
+    <string name="error_empty">Введите сумму покупки</string>
+    <string name="error_invalid">Введите корректное число</string>
+    <string name="error_negative">Сумма не может быть отрицательной</string>
+
+    <string name="default_amount">0,00 ₽</string>
+    <string name="default_percent">0%</string>
+
+    <string name="format_amount">%1$s ₽</string>
+    <string name="format_percent">%1$d%%</string>
+</resources>
